@@ -1,0 +1,38 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="95" fill="#E3F2FD" stroke="#1976D2" stroke-width="3"/>
+  
+  <!-- Hand -->
+  <path d="M50 140 Q60 130 80 135 L120 140 Q140 145 145 160 Q140 175 120 170 L80 165 Q60 160 50 140 Z" fill="#FFAB91" stroke="#5D4037" stroke-width="2"/>
+  
+  <!-- Plant stem -->
+  <path d="M100 140 Q105 120 110 100 Q115 80 120 60" fill="none" stroke="#4CAF50" stroke-width="4"/>
+  
+  <!-- Leaves -->
+  <ellipse cx="115" cy="85" rx="8" ry="15" fill="#81C784" transform="rotate(-30 115 85)"/>
+  <ellipse cx="125" cy="75" rx="8" ry="15" fill="#81C784" transform="rotate(30 125 75)"/>
+  
+  <!-- Money bill -->
+  <rect x="90" y="40" width="60" height="35" rx="5" fill="#4CAF50" stroke="#2E7D32" stroke-width="2"/>
+  <rect x="95" y="45" width="50" height="25" rx="3" fill="#81C784"/>
+  
+  <!-- Dollar sign -->
+  <text x="120" y="65" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#2E7D32" text-anchor="middle">$</text>
+  
+  <!-- Decorative circles on bill -->
+  <circle cx="105" cy="52" r="3" fill="#2E7D32"/>
+  <circle cx="135" cy="52" r="3" fill="#2E7D32"/>
+  <circle cx="105" cy="68" r="3" fill="#2E7D32"/>
+  <circle cx="135" cy="68" r="3" fill="#2E7D32"/>
+  
+  <!-- Growth arrows -->
+  <path d="M160 120 L170 110 L165 115 L175 105" fill="none" stroke="#FF9800" stroke-width="3" stroke-linecap="round"/>
+  <path d="M170 130 L180 120 L175 125 L185 115" fill="none" stroke="#FF9800" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- Coins -->
+  <circle cx="40" cy="100" r="12" fill="#FFD54F" stroke="#F57F17" stroke-width="2"/>
+  <text x="40" y="105" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#F57F17" text-anchor="middle">¢</text>
+  
+  <circle cx="25" cy="120" r="10" fill="#FFD54F" stroke="#F57F17" stroke-width="2"/>
+  <text x="25" y="125" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#F57F17" text-anchor="middle">¢</text>
+</svg>
